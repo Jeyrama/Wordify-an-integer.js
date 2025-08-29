@@ -29,3 +29,5 @@ function wordify(n) {
   strip(1, 1, singleMap, ' ', '');
   return out.trim();
 }
+
+// or
