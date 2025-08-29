@@ -31,3 +31,10 @@ function wordify(n) {
 }
 
 // or
+
+function wordify(n){
+  if (n<20) return ["","one","two","three","four","five","six","seven","eight","nine","ten",
+  "eleven","twelve","thirteen","fourteen","fifteen","sixteen","seventeen","eighteen","nineteen"][n];
+  if (n<100) return [["twenty","thirty","forty","fifty","sixty","seventy","eighty","ninety"][Math.floor((n-20)/10)],wordify(n%10)].join(" ").trim();
+  if (n<1000) return [wordify(Math.floor(n/100))+" hundred",wordify(n%100)].join(" ").trim();
+}
